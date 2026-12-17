@@ -46,15 +46,16 @@ Introduces the `Y` (target present) / `N` (target absent) response keys, central
 
 ![Practice Block Screen](Screenshot/03_practice.png)
 
-### 4. Experimental Block Start
-Transitions from practice into the timed experimental blocks with the assigned speed or accuracy instruction.
+### 4. Pre-Trial Fixation Cue
+Displays a variable central fixation cross (`+`) before each stimulus array to standardize gaze and filter premature responses (`< 150 ms`).
 
-![Block Start Screen](Screenshot/04_start.png)
+![Fixation Cross Screen](Screenshot/04_start.png)
 
 ### 5. Experimental Stimulus Display
-Example of a high-similarity **Angular** target-present trial (`X` among `K, Y, V, N, Z`) rendered in high-contrast monochrome with a low-salience withdrawal footer.
+Example of a low-similarity **Curved** target-absent trial (`O, C, Q, U, G`, no target `X`) rendered in high-contrast monochrome with a low-salience withdrawal footer.
 
-![Angular Stimulus Trial](Screenshot/05_stimulus_angular.png)
+![Curved Stimulus Trial](Screenshot/05_stimulus_angular.png)
+
 ---
 
 ## Running the Experiment
