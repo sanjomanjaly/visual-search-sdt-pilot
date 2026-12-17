@@ -34,23 +34,27 @@ A standalone Python/Tkinter behavioral experiment measuring how **target–distr
 ### 1. Anonymous ID Entry & Automatic Counterbalancing
 Prompts for a standardized anonymous ID (e.g., `P001`), which configures the output folder and deterministically assigns block order.
 
-![ID Entry Screen](screenshots/01_id_entry.png)
+![ID Entry Screen](Screenshot/01_id_entry.png)
 
 ### 2. Voluntary Consent & Block Assignment Check
 Displays task structure, privacy guarantees, withdrawal instructions, and the assigned AB/BA block sequence before consent is confirmed with `SPACE`.
 
-![Consent Screen](screenshots/02_consent.png)
+![Consent Screen](Screenshot/02_consent.png)
 
 ### 3. Practice Block Instructions
 Introduces the `Y` (target present) / `N` (target absent) response keys, central `+` fixation cue, and brief accuracy feedback across 8 warm-up trials.
 
-![Practice Block Screen](screenshots/03_practice.png)
+![Practice Block Screen](Screenshot/03_practice.png)
 
-### 4. Experimental Stimulus Display
+### 4. Experimental Block Start
+Transitions from practice into the timed experimental blocks with the assigned speed or accuracy instruction.
+
+![Block Start Screen](Screenshot/04_start.png)
+
+### 5. Experimental Stimulus Display
 Example of a high-similarity **Angular** target-present trial (`X` among `K, Y, V, N, Z`) rendered in high-contrast monochrome with a low-salience withdrawal footer.
 
-![Angular Stimulus Trial](screenshots/04_stimulus_angular.png)
-
+![Angular Stimulus Trial](Screenshot/05_stimulus_angular.png)
 ---
 
 ## Running the Experiment
